@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.85 9.85 5.38 3.35">
+  <defs>
+    <linearGradient id="mclPapaya" x1="0%" y1="50%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6a00"/>
+      <stop offset="55%" stop-color="#ff8000"/>
+      <stop offset="100%" stop-color="#ff9900"/>
+    </linearGradient>
+  </defs>
+  <path d="M19.062 11.713C22.367 9.574 26.81 9.505 21.626 12.961L21.708 12.851C23.175 10.835 20.186 11.288 19.13 11.685L19.062 11.713Z" fill="url(#mclPapaya)"/>
+</svg>

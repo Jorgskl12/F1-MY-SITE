@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 74">
+  <defs>
+    <linearGradient id="rpPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffaddb"/>
+      <stop offset="100%" stop-color="#ec59a8"/>
+    </linearGradient>
+  </defs>
+  <!-- Forward-leaning R in BWT Pink -->
+  <path d="M16 11 L48 11 C58 11 62 17 60 26 C58.5 33 53 37.5 46 39 L55 63 L40 63 L32.5 41 L24 41 L19 63 L6 63 Z M26.5 22 L24.5 31.5 L41.5 31.5 C45 31.5 47 29.5 47.7 26.5 C48.3 23.5 46.7 22 43 22 Z" fill="url(#rpPink)" fill-rule="evenodd"/>
+  <!-- Forward-leaning P in Crisp White -->
+  <path d="M68 11 L97 11 C108 11 112 17.5 110 27.5 C107.8 37.5 100 43.5 88.5 43.5 L75.5 43.5 L71 63 L57.5 63 Z M78 22 L75.5 33 L88 33 C92.5 33 95 30.8 95.8 27.2 C96.6 23.8 94.8 22 90.5 22 Z" fill="#ffffff" fill-rule="evenodd"/>
+</svg>

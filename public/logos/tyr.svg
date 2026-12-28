@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="#003399" stroke="#ffffff" stroke-width="4.5"/>
+  <circle cx="50" cy="50" r="37" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.75"/>
+  <!-- Bold classic Tyrrell T -->
+  <path d="M24 29 L76 29 L76 41 L57 41 L57 76 L43 76 L43 41 L24 41 Z" fill="#ffffff"/>
+</svg>

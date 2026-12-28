@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 76">
+  <defs>
+    <linearGradient id="wilBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00a3e0"/>
+      <stop offset="100%" stop-color="#005aff"/>
+    </linearGradient>
+  </defs>
+  <!-- Left V-stroke (Williams Blue) -->
+  <polygon points="6,11 20,11 33,51 58,11 72,11 39,65 25,65" fill="url(#wilBlue)"/>
+  <!-- Right interlocking V-stroke (Pure White, parallel with crisp negative-space channel) -->
+  <polygon points="56,49 79,11 93,11 79,51 104,11 118,11 84,65 70,65 75,38 61,60" fill="#ffffff"/>
+</svg>

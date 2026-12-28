@@ -1,0 +1,1778 @@
+PRACTICE | SESSION PREPARATION AND LONG-RUN ANALYSIS
+Track: fn_barcelona | Session: Practice | Captured: 2026-12-28 04:30:44
+Status: LIVE | Drivers: 1 | Completed laps: 0 | Elapsed: 40.0 s
+Session type: PRACTICE | Timed: no | Duration target: 0 min | Lap target: 0
+
+============================================================================================
+1. DRIVER PACE ORDER (TYRE-NEUTRAL WHEN PEER DATA EXISTS)
+============================================================================================
+RANK  DRIVER                    CAR                    BEST      AVG CLEAN TYRE-NEUTRAL CLEAN    MAX     
+N/A   Jorgskl                   Lamborghini Huracan ST N/A       N/A       N/A          0        218     
+
+============================================================================================
+2. LAP PROGRESSION AND PACE CONSISTENCY
+============================================================================================
+Jorgskl | best N/A | average clean N/A | SD N/A | consistency CV N/A | estimated stint drift N/A
+
+============================================================================================
+3. TYRE AND STINT WORK
+============================================================================================
+Jorgskl | no completed stint lap recorded
+  Average tyre wear: 0.0028 | Core temperature: 18.6 C
+
+============================================================================================
+4. SECTORS, SPEED AND TRACK CONDITIONS
+============================================================================================
+Session best S1: N/A | N/A | lap N/A
+Session best S2: N/A | N/A | lap N/A
+Session best S3: N/A | N/A | lap N/A
+Jorgskl | avg speed 125.8 km/h | max speed 217.6 km/h | avg gap to leader N/A
+Latest captured conditions:
+  Rain intensity: 0.0%
+  Road grip: 85.0%
+  Ambient temperature: 10.0 C
+  Track temperature: 14.8 C
+
+============================================================================================
+5. PIT VISITS, EVENTS AND DATA QUALITY
+============================================================================================
+Jorgskl | lap 1 | lane 3.70 s | stationary 1.39 s | complete
+Captured events: 2 | Frame samples: 2341 | Telemetry samples: 200
+     0.00 s | PIT_ENTRY | Jorgskl
+     3.70 s | PIT_STOP | Jorgskl
+No data-quality warnings were recorded.
+Pace drift is an observed lap-time trend, not a tyre-only degradation measurement. When peer data exists, the main pace order uses same-compound peer-normalized pace; otherwise the driver is shown as unranked rather than using an unfair mixed-compound order.
+
+============================================================================================
+ADVANCED LIVE DRIVER & TEAM PERFORMANCE
+============================================================================================
+TYRE-NEUTRAL DRIVER PACE (peer-normalized within the same compound)
+Delta is driver average minus the median average of other drivers on the same compound; negative is quicker. Minimum 2 clean laps per driver/compound. No valid peer reference = N/A.
+  UNRANKED Jorgskl                | team NOT PROVIDED | no same-compound peer sample met the minimum threshold
+
+COMPONENT METRICS — EVERY DRIVER
+  Jorgskl                  | team NOT PROVIDED         | avg clean N/A | best N/A | gap to session best N/A | avg gap to leader N/A | SD N/A | top 217.6 km/h | full-throttle avg 159.4 km/h | straight-line proxy 175.6 km/h | braking decel N/A | accel 0.41 g
+    Cornering proxy by speed band (|lateral G| >= 0.45): low 47.6 km/h, 0.97 g | medium 143.2 km/h, 1.22 g | high 190.5 km/h, 1.14 g
+    Evidence score: N/A (insufficient measurable components)
+    S01 telemetry: avg speed 125.7 km/h | max speed 217.3 km/h | throttle 63.2% | brake 9.1% | samples 182
+    Track zone Elf: avg speed 85.6 km/h | avg lateral G 0.99 g | samples 47
+    Track zone Renault: avg speed 140.2 km/h | avg lateral G 1.00 g | samples 53
+    Teammate pace: N/A (team identity or comparable same-compound reference unavailable).
+
+TEAM PERFORMANCE — ALL IDENTIFIED TEAMS
+No team labels were exposed by CSP/entry list; no team identities have been guessed.
+
+LIVE SESSION RECORDS / ACHIEVEMENTS
+  Fastest captured clean lap: N/A | N/A
+  Highest sampled top speed: Jorgskl | 217.6 km/h
+  Most consistent (min 4 clean laps): N/A | N/A
+  Biggest later-session improvement (min 6 clean laps): N/A | N/A
+  Best tyre-neutral pace: N/A | N/A
+
+TEAM SECTOR COMPARISON — MEASURED LAP SPLITS
+  S1: no complete sector samples available for team comparison.
+  S2: no complete sector samples available for team comparison.
+  S3: no complete sector samples available for team comparison.
+
+TYRE COMPOUND OBSERVATIONS — RAW SESSION DATA, NOT A CONTROLLED TYRE TEST
+No clean completed laps with known tyre compound were captured.
+Tyre compound deltas are observational averages; fuel, track evolution, traffic, temperature, setup and stint age are not fully controlled. They are not used as fixed offsets in the driver ranking.
+Vehicle dynamics are sampled from CSP StateCar acceleration/gas/brake at telemetry cadence. Corner speed bands are telemetry proxies, not official corner classifications or a full aerodynamic/vehicle model.
+Generated by RaceReport 3.4.0 | Practice-only report; race and qualifying files are not modified.
+
+<!-- RR_DASHBOARD_DATA_BEGIN -->
+{
+  "_raceReport": {
+    "awards": [],
+    "complete": false,
+    "conditionsSamples": [
+      {
+        "ambientTemperatureC": 25.5764427185059,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 42.1047401428223,
+        "timeSeconds": 0.192220300000001
+      },
+      {
+        "ambientTemperatureC": 27.2648220062256,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 45.2170715332031,
+        "timeSeconds": 0.402564399999999
+      },
+      {
+        "ambientTemperatureC": 28.0446968078613,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 46.6546745300293,
+        "timeSeconds": 0.5813457
+      },
+      {
+        "ambientTemperatureC": 28.564338684082,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 47.6125717163086,
+        "timeSeconds": 0.798076200000001
+      },
+      {
+        "ambientTemperatureC": 28.7985610961914,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 48.0443305969238,
+        "timeSeconds": 0.984292200000001
+      },
+      {
+        "ambientTemperatureC": 28.9426136016846,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 48.3098754882812,
+        "timeSeconds": 1.1951462
+      },
+      {
+        "ambientTemperatureC": 29.0121898651123,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 48.4381370544434,
+        "timeSeconds": 1.3845857
+      },
+      {
+        "ambientTemperatureC": 29.0533695220947,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 48.514045715332,
+        "timeSeconds": 1.5900839
+      },
+      {
+        "ambientTemperatureC": 29.0751914978027,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 48.5542678833008,
+        "timeSeconds": 1.7949744
+      },
+      {
+        "ambientTemperatureC": 20.6344947814941,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 33.6181373596191,
+        "timeSeconds": 1.9846446
+      },
+      {
+        "ambientTemperatureC": 15.6148300170898,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 24.7356510162354,
+        "timeSeconds": 2.1919345
+      },
+      {
+        "ambientTemperatureC": 13.0488262176514,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 20.1950130462646,
+        "timeSeconds": 2.3903906
+      },
+      {
+        "ambientTemperatureC": 11.6609869003296,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 17.7391757965088,
+        "timeSeconds": 2.5877977
+      },
+      {
+        "ambientTemperatureC": 10.9132776260376,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 16.4160804748535,
+        "timeSeconds": 2.7822806
+      },
+      {
+        "ambientTemperatureC": 10.4930086135864,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 15.6723957061768,
+        "timeSeconds": 2.9825836
+      },
+      {
+        "ambientTemperatureC": 10.2676334381104,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 15.2735872268677,
+        "timeSeconds": 3.181111
+      },
+      {
+        "ambientTemperatureC": 10.1384382247925,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 15.0449705123901,
+        "timeSeconds": 3.3953539
+      },
+      {
+        "ambientTemperatureC": 10.0751085281372,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.9329051971436,
+        "timeSeconds": 3.5940704
+      },
+      {
+        "ambientTemperatureC": 10.0423135757446,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8748760223389,
+        "timeSeconds": 3.7804271
+      },
+      {
+        "ambientTemperatureC": 10.0224361419678,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8397006988525,
+        "timeSeconds": 3.9864083
+      },
+      {
+        "ambientTemperatureC": 10.0118112564087,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8208990097046,
+        "timeSeconds": 4.1946629
+      },
+      {
+        "ambientTemperatureC": 10.0065546035767,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8115978240967,
+        "timeSeconds": 4.3858023
+      },
+      {
+        "ambientTemperatureC": 10.0034284591675,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8060684204102,
+        "timeSeconds": 4.5959348
+      },
+      {
+        "ambientTemperatureC": 10.0018911361694,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8033504486084,
+        "timeSeconds": 4.7885865
+      },
+      {
+        "ambientTemperatureC": 10.0009422302246,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8016681671143,
+        "timeSeconds": 5.0132968
+      },
+      {
+        "ambientTemperatureC": 10.0005340576172,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8009452819824,
+        "timeSeconds": 5.1975248
+      },
+      {
+        "ambientTemperatureC": 10.0002927780151,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.80051612854,
+        "timeSeconds": 5.3930568
+      },
+      {
+        "ambientTemperatureC": 10.0001592636108,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8002815246582,
+        "timeSeconds": 5.5900616
+      },
+      {
+        "ambientTemperatureC": 10.0000867843628,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8001537322998,
+        "timeSeconds": 5.78592
+      },
+      {
+        "ambientTemperatureC": 10.0000467300415,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000831604004,
+        "timeSeconds": 5.9814636
+      },
+      {
+        "ambientTemperatureC": 10.0000247955322,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000431060791,
+        "timeSeconds": 6.1930777
+      },
+      {
+        "ambientTemperatureC": 10.0000143051147,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000230789185,
+        "timeSeconds": 6.3863217
+      },
+      {
+        "ambientTemperatureC": 10.0000085830688,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.800012588501,
+        "timeSeconds": 6.5829389
+      },
+      {
+        "ambientTemperatureC": 10.0000085830688,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000078201294,
+        "timeSeconds": 6.7941657
+      },
+      {
+        "ambientTemperatureC": 10.0000085830688,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000078201294,
+        "timeSeconds": 6.9886562
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 7.185332
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 7.3805651
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 7.5939571
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 7.7900026
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 7.9851197
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 8.1961578
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 8.3888838
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 8.5816119
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 8.7916941
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 8.9850746
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 9.1966521
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 9.3909043
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 9.5871685
+      },
+      {
+        "ambientTemperatureC": 10.0000076293945,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000068664551,
+        "timeSeconds": 9.7815385
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 9.9851236
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 10.1830407
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 10.3979448
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 10.5924646
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 10.7834745
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 10.9929153
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 11.1835503
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 11.390095
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 11.5822583
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 11.7895216
+      },
+      {
+        "ambientTemperatureC": 10.0000066757202,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000059127808,
+        "timeSeconds": 11.9811198
+      },
+      {
+        "ambientTemperatureC": 10.0000057220459,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000049591064,
+        "timeSeconds": 12.1893999
+      },
+      {
+        "ambientTemperatureC": 10.0000057220459,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000049591064,
+        "timeSeconds": 12.3976145
+      },
+      {
+        "ambientTemperatureC": 10.0000057220459,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000049591064,
+        "timeSeconds": 12.5850785
+      },
+      {
+        "ambientTemperatureC": 10.0000057220459,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000049591064,
+        "timeSeconds": 12.7919414
+      },
+      {
+        "ambientTemperatureC": 10.0000057220459,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000049591064,
+        "timeSeconds": 12.980994
+      },
+      {
+        "ambientTemperatureC": 10.0000057220459,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000049591064,
+        "timeSeconds": 13.1880735
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 13.3906587
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 13.5956531
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 13.7829326
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 13.9870097
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 14.1898271
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 14.3929984
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 14.5815734
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 14.7864834
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 14.991596
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 15.1971239
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 15.3838981
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 15.5892611
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 15.7819313
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 15.9832946
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 16.1816673
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 16.3958048
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 16.5931706
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 16.788781
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 16.9823242
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 17.1923434
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 17.3856422
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 17.5940856
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 17.78547
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 17.9916293
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 18.1813182
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 18.3865705
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 18.5803535
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 18.7883577
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 18.981484
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 19.1932305
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 19.3916676
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 19.5928831
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 19.7956508
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 19.9829678
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 20.1909669
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 20.3812115
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 20.5946014
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 20.7922461
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 20.9956353
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 21.1956787
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 21.3813098
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 21.5979578
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 21.7948584
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 21.9921984
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 22.1854418
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 22.3957719
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 22.5860974
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 22.7940584
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 22.9852028
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 23.1922134
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 23.3946556
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 23.5811522
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 23.7813257
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 23.9807512
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 24.180994
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 24.3844482
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 24.5871951
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 24.7916989
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 24.9977217
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 25.1851302
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 25.3917705
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 25.5811665
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 25.7855738
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 25.98934
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 26.1923678
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 26.3867876
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 26.5938621
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 26.7819842
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 26.983593
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 27.181095
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 27.3815378
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 27.5945837
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 27.7931398
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 27.9904974
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 28.1905599
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 28.386584
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 28.5824253
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 28.7805772
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 28.9948743
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 29.1916421
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 29.3897395
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 29.5910116
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 29.7907931
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 29.9919622
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 30.1919815
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 30.3904173
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 30.5869514
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 30.7959264
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 30.9880694
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 31.1968779
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 31.3880525
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 31.5945841
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 31.7856691
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 31.9928189
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 32.181775
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 32.3886672
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 32.5955543
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 32.7865147
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 32.9907021
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 33.1813941
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 33.3871101
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 33.5939961
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 33.7865967
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 33.9950549
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 34.1873353
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 34.3804418
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 34.5914561
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 34.790983
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 34.9935082
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 35.1963624
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 35.3870358
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 35.5957741
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 35.7896733
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 35.98449
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 36.1971925
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 36.3924517
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 36.5896599
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 36.7858151
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 36.9838453
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 37.1827328
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 37.3805938
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 37.5947146
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 37.7924587
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 37.9883522
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 38.183387
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 38.3958396
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 38.5921635
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 38.7858795
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 38.9815474
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 39.1927616
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 39.3865775
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 39.5820481
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 39.7937846
+      },
+      {
+        "ambientTemperatureC": 10.0000047683716,
+        "rainIntensity": 0,
+        "roadGrip": 0.850000023841858,
+        "roadTemperatureC": 14.8000040054321,
+        "timeSeconds": 39.9872866
+      }
+    ],
+    "dataWarnings": [],
+    "drivers": [
+      {
+        "acReportedBestLapTimeMs": 0,
+        "aiAggression": -1,
+        "aiLevel": -1,
+        "averageCleanLap": null,
+        "averageGapToLeaderSeconds": null,
+        "averageSpeedKmh": 125.775905877406,
+        "bestLap": null,
+        "bestLapNumber": null,
+        "car": "ks_lamborghini_huracan_st",
+        "carModel": "Lamborghini Huracan ST",
+        "consistencyCoefficient": null,
+        "driverNumber": "99",
+        "engineLifeLeftMinimum": 1000,
+        "fastestLapCount": 0,
+        "fastestLapRecords": 0,
+        "fastestSectorRecords": [
+          0,
+          0,
+          0
+        ],
+        "finishPosition": 1,
+        "gapToSessionBestMs": null,
+        "gearboxDamageMaximum": 0,
+        "index": 0,
+        "isAI": false,
+        "lapsCaptured": 0,
+        "lapsCompleted": 0,
+        "lapsLed": 0,
+        "maximumSpeedKmh": 217.556838989258,
+        "missingLapRecords": 0,
+        "name": "Jorgskl",
+        "nationality": "Italy",
+        "overtaken": 0,
+        "overtakes": 0,
+        "paceByHalf": {
+          "firstHalfAverageMs": null,
+          "secondHalfAverageMs": null,
+          "secondHalfImprovementMs": null
+        },
+        "performance": {
+          "components": {},
+          "coverageWeight": 0,
+          "score": null,
+          "weights": {}
+        },
+        "pitStops": [
+          {
+            "completed": true,
+            "compoundAfter": "M",
+            "compoundBefore": "M",
+            "entryPosition": 1,
+            "entryTimeSeconds": 0,
+            "exitPosition": 1,
+            "exitTimeSeconds": 3.6952227,
+            "lap": 1,
+            "pitLaneDurationSeconds": 3.6952227,
+            "stationaryDurationSeconds": 1.38788989465684,
+            "timeType": "pit_lane_time_not_stationary_service_time"
+          }
+        ],
+        "positionsByLap": [],
+        "positionsGained": 0,
+        "retirement": false,
+        "sectorStats": {
+          "averageMs": [
+            null,
+            null,
+            null
+          ],
+          "bestLap": [
+            null,
+            null,
+            null
+          ],
+          "bestMs": [
+            null,
+            null,
+            null
+          ]
+        },
+        "skin": "racing_99",
+        "standardDeviationCleanLap": null,
+        "startPosition": 1,
+        "stints": [],
+        "team": null,
+        "timeLeadingSeconds": 36.3619116805494,
+        "tyreNeutralPace": {
+          "comparedCompounds": [],
+          "confidence": "UNAVAILABLE",
+          "deltaToSameCompoundPeersMs": null,
+          "teammateDeltaMs": null
+        },
+        "tyreStats": {
+          "averageCoreTemperatureC": 18.5830462194162,
+          "averageWear": 0.00283150221522002,
+          "estimatedPaceDriftMsPerLap": null
+        },
+        "vehicleDynamics": {
+          "accelerationGWeighted": 11.5036552014631,
+          "accelerationSeconds": 28.3869582354089,
+          "brakeWeighted": 3.4349115153564,
+          "brakingDecelGWeighted": 3.57772997012048,
+          "brakingDecelSeconds": 0,
+          "brakingInputWeighted": 3.4349115153564,
+          "brakingSeconds": 3.95002675037829,
+          "brakingSpeedWeighted": 531.811574395073,
+          "cornerBands": {
+            "high": {
+              "lateralGWeighted": 2.13477749084288,
+              "samples": 9,
+              "seconds": 1.86938961874692,
+              "speedWeighted": 356.143415709547
+            },
+            "low": {
+              "lateralGWeighted": 3.63792812436785,
+              "samples": 18,
+              "seconds": 3.75148646226151,
+              "speedWeighted": 178.410389532869
+            },
+            "medium": {
+              "lateralGWeighted": 14.7451001254234,
+              "samples": 58,
+              "seconds": 12.109359589219,
+              "speedWeighted": 1733.74649560276
+            }
+          },
+          "durationSeconds": 37.9469960875807,
+          "dynamicsSamples": 182,
+          "fullThrottleSeconds": 15.6689873977563,
+          "fullThrottleSpeedWeighted": 2498.03149250286,
+          "fullThrottleTopSpeedKmh": 216.067230224609,
+          "lateralGWeighted": 23.2829014459868,
+          "lateralLoadSeconds": 37.9469960875807,
+          "maxAccelerationG": 0.643261253833771,
+          "maxBrakingG": 2.23020100593567,
+          "samples": 182,
+          "straightLineSeconds": 9.36790995066981,
+          "straightLineSpeedWeighted": 1644.98281401776,
+          "straightLineTopSpeedKmh": 216.067230224609,
+          "throttleWeighted": 23.9937631305228,
+          "timingSectors": {
+            "S01": {
+              "brakeWeighted": 3.4349115153564,
+              "lateralGWeighted": 23.2829014459868,
+              "longitudinalGWeighted": 6.09847031185511,
+              "maxSpeedKmh": 217.265838623047,
+              "samples": 182,
+              "seconds": 37.9469960875807,
+              "speedWeighted": 4771.11370220237,
+              "throttleWeighted": 23.9937631305228
+            }
+          },
+          "trackZones": {
+            "Elf": {
+              "brakeWeighted": 3.38274783935454,
+              "lateralGWeighted": 9.72291236080021,
+              "longitudinalGWeighted": -3.68002859280901,
+              "maxSpeedKmh": 201.496063232422,
+              "samples": 47,
+              "seconds": 9.80140480138356,
+              "speedWeighted": 839.016810612179,
+              "throttleWeighted": 1.97590941035436
+            },
+            "Renault": {
+              "brakeWeighted": 0,
+              "lateralGWeighted": 11.1222618823324,
+              "longitudinalGWeighted": 3.12471471321417,
+              "maxSpeedKmh": 182.738632202148,
+              "samples": 53,
+              "seconds": 11.0754323728382,
+              "speedWeighted": 1552.44406199904,
+              "throttleWeighted": 7.9738601059028
+            }
+          }
+        }
+      }
+    ],
+    "events": [
+      {
+        "driver": "Jorgskl",
+        "lap": 1,
+        "position": 1,
+        "timeSeconds": 0,
+        "type": "PIT_ENTRY"
+      },
+      {
+        "completed": true,
+        "compoundAfter": "M",
+        "compoundBefore": "M",
+        "driver": "Jorgskl",
+        "entryPosition": 1,
+        "exitPosition": 1,
+        "lap": 1,
+        "pitLaneDurationSeconds": 3.6952227,
+        "stationaryDurationSeconds": 1.38788989465684,
+        "timeSeconds": 3.6952227,
+        "type": "PIT_STOP"
+      }
+    ],
+    "fastestLap": {
+      "driver": null,
+      "lap": null,
+      "timeMs": null
+    },
+    "fastestSectors": [
+      {
+        "driver": null,
+        "lap": null,
+        "sector": 1,
+        "timeMs": null
+      },
+      {
+        "driver": null,
+        "lap": null,
+        "sector": 2,
+        "timeMs": null
+      },
+      {
+        "driver": null,
+        "lap": null,
+        "sector": 3,
+        "timeMs": null
+      }
+    ],
+    "generatedAt": "2026-12-28 04:30:44",
+    "insights": [],
+    "lapDetails": [],
+    "overtakes": [],
+    "partialSession": false,
+    "schema": "RaceReport/3.4",
+    "session": {
+      "durationSeconds": 40.0405975,
+      "durationTargetMinutes": 0,
+      "endedAtGameTimeSeconds": null,
+      "frameSampleCount": 2341,
+      "isTimedRace": false,
+      "lapTarget": 0,
+      "name": "Practice",
+      "rainIntensity": 0,
+      "roadGrip": 0.850000023841858,
+      "startedAtGameTimeSeconds": 7.6962418,
+      "telemetrySampleCount": 200,
+      "telemetrySampleIntervalSeconds": 0.2,
+      "type": "PRACTICE",
+      "typeCode": 1
+    },
+    "source": "Assetto Corsa CSP Lua API",
+    "teamPerformance": [],
+    "track": "fn_barcelona",
+    "trackLengthM": 4614.59619140625,
+    "tyreCompounds": []
+  },
+  "extras": [
+    {
+      "name": "bestlap",
+      "time": 0
+    }
+  ],
+  "number_of_sessions": 1,
+  "players": [
+    {
+      "car": "ks_lamborghini_huracan_st",
+      "name": "Jorgskl",
+      "skin": "racing_99"
+    }
+  ],
+  "sessions": [
+    {
+      "bestLaps": [],
+      "duration": 0,
+      "event": 0,
+      "laps": [],
+      "lapsCount": 0,
+      "lapstotal": [
+        0
+      ],
+      "name": "Practice",
+      "raceResult": [
+        0
+      ],
+      "type": 1
+    }
+  ],
+  "track": "fn_barcelona"
+}
+<!-- RR_DASHBOARD_DATA_END -->

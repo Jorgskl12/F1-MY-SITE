@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78">
+  <defs>
+    <linearGradient id="haasRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f01638"/>
+      <stop offset="100%" stop-color="#c40423"/>
+    </linearGradient>
+  </defs>
+  <!-- Left Haas H blade + top-left wing hook -->
+  <path d="M10 9 L39 9 L36.2 21 L29.5 21 L20.2 69 L6.2 69 L15.5 21 L7.2 21 Z" fill="url(#haasRed)"/>
+  <!-- Right Haas H blade + bottom-right wing hook -->
+  <path d="M70.8 9 L84.8 9 L75.5 57 L85.8 57 L83 69 L54 69 L56.8 57 L61.5 57 Z" fill="url(#haasRed)"/>
+  <!-- Parallel crisp white center speed bar with symmetric angled gaps -->
+  <polygon points="31.5,33.5 60.5,33.5 58.2,45.5 29.2,45.5" fill="#ffffff"/>
+</svg>

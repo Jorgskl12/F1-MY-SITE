@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR" class="dark scroll-smooth bg-[#050506]">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>F1 Archive & Analytics</title>
+    <meta name="description" content="F1 personal database, race results, championship standings, telemetry, and all-time Hall of Fame." />
+    <meta property="og:title" content="F1 Archive & Analytics" />
+    <meta property="og:description" content="F1 personal database, race results, championship standings, telemetry, and all-time Hall of Fame." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#050506] text-zinc-100 antialiased selection:bg-[#e10600] selection:text-white min-h-screen">
+    <div id="root"></div>
+    <!-- Load F1 Historic Database & Seasons -->
+    <script src="/data/legacy_data.js"></script>
+    <script src="/data/records_db.js"></script>
+    <script src="/seasons/S15.js"></script>
+    <script src="/seasons/S16.js"></script>
+    <script src="/seasons/S17.js"></script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

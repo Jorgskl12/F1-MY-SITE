@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 88">
+  <!-- Classic emerald green triangular knit crest -->
+  <path d="M50 8 C68 8 88 30 91 56 C93 74 82 81 50 81 C18 81 7 74 9 56 C12 30 32 8 50 8 Z" fill="#008b5e"/>
+  <!-- Interlaced white Benetton knit-loop stitch inside -->
+  <path d="M50 22 C43 34 36 46 31 59 C29 64 33 67 38 64 C43 61 47 54 50 48 C53 54 57 61 62 64 C67 67 71 64 69 59 C64 46 57 34 50 22 Z" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M35 48 C43 44 57 44 65 48" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+</svg>

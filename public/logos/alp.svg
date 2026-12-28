@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 84">
+  <defs>
+    <linearGradient id="alpBlue" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0057b8"/>
+      <stop offset="60%" stop-color="#0090ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="alpSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <polygon points="12,75 58,9 75,9 28,75" fill="url(#alpSilver)"/>
+  <polygon points="58,9 75,9 87,75 72,75" fill="url(#alpBlue)"/>
+  <polygon points="12,48 70,48 72,57 8,57" fill="url(#alpSilver)"/>
+</svg>
