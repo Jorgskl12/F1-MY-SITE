@@ -168,6 +168,7 @@ function telemetryAutosavePlugin() {
 
 export default defineConfig(() => {
   return {
+    base: '/F1-MY-SITE/',
     plugins: [react(), tailwindcss(), telemetryAutosavePlugin()],
     resolve: {
       alias: {
@@ -185,4 +186,3 @@ export default defineConfig(() => {
     },
   };
 });
-
